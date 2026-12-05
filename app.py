@@ -23,7 +23,7 @@ st.write("Trains run across the United States around the clock, and someone has 
          "constantly changing shifts. This project asks do those schedules make "
          "mistakes more likely?")
 
-st.image("rail_map.png", caption="U.S. rail lines (gray) and urban areas (orange), with Illinois in blue. "
+st.image("Rail_Map.png", caption="U.S. rail lines (gray) and urban areas (orange), with Illinois in blue. "
          "Chicago is the country's biggest rail hub. Map I made from U.S. Census Bureau TIGER/Line 2026 data.")
 
 st.write("To find out, I used a Federal Railroad Administration dataset with the work schedules of train "
